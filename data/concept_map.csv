@@ -1,0 +1,6 @@
+source_vocab,source_code,omop_concept_id,omop_concept_name,domain_id
+ICD10CM,E11.9,201826,Type 2 diabetes mellitus without complication,Condition
+ICD10CM,I10,320128,Essential hypertension,Condition
+SNOMED,195967001,317009,Asthma,Condition
+LOINC,4548-4,3004410,Hemoglobin A1c/Hemoglobin.total in Blood,Measurement
+LOINC,2339-0,3000907,Glucose [Mass/volume] in Blood,Measurement

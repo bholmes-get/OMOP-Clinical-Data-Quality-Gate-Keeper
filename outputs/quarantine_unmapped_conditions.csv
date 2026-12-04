@@ -1,0 +1,2 @@
+condition_id,patient_id,encounter_id,source_vocab,source_code,condition_date
+C04,P004,E104,ICD10CM,ZZZ.999,2025-01-21

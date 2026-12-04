@@ -1,0 +1,11 @@
+{
+  "generated_at_utc": "2026-12-04T00:51:25.412589+00:00",
+  "gate_decision": "QUARANTINED",
+  "total_issues": 4,
+  "checks": {
+    "orphan_patients": 1,
+    "bad_encounter_dates": 1,
+    "unmapped_conditions": 1,
+    "implausible_hba1c": 1
+  }
+}

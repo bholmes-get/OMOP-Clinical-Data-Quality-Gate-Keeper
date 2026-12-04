@@ -1,0 +1,5 @@
+encounter_id,patient_id,start_date,end_date,visit_type
+E101,P001,2025-01-10,2025-01-12,Inpatient
+E102,P002,2025-02-03,2025-02-03,Outpatient
+E103,P003,2025-03-15,2025-03-10,Emergency
+E104,P004,2025-01-20,2025-01-25,Inpatient

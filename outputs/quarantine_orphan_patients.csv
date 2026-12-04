@@ -1,0 +1,2 @@
+patient_id,source_system,birth_year,sex
+P005,EHR_ALPHA,1984,F

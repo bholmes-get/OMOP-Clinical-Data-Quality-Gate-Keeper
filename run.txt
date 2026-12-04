@@ -1,0 +1,4 @@
+python -m pytest -o cache_dir=tests/.pytest_cache
+
+Was generating WinError5 Access is Denied. 
+This will allow to run test_dq_and_omop.py

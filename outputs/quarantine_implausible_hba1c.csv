@@ -1,0 +1,2 @@
+measurement_id,patient_id,loinc_code,value_num,unit,measurement_date
+M03,P004,4548-4,42.0,%,2025-01-22

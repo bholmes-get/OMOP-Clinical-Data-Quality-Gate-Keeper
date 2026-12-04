@@ -1,0 +1,2 @@
+encounter_id,patient_id,start_date,end_date,visit_type
+E103,P003,2025-03-15,2025-03-10,Emergency
